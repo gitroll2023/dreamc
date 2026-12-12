@@ -437,7 +437,7 @@ export default function SurveyPage() {
                       <RadioGroupItem value="challenge-of-2026" id="challenge-of-2026" />
                       <Label htmlFor="challenge-of-2026" className="font-normal cursor-pointer flex-1">
                         <div>
-                          <span className="font-semibold">챌린지 오브 2026</span>
+                          <span className="font-semibold">챌린지 오브 2027</span>
                           <p className="text-sm text-muted-foreground mt-1">
                             비전 플래너와 함께하는 목표 설정, 감정관리, 자기개선 프로그램
                           </p>
