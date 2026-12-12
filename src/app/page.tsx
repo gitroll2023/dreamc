@@ -61,7 +61,7 @@ export default function Home() {
   const programs = [
     {
       id: 1,
-      title: "챌린지 오브 2026",
+      title: "챌린지 오브 2027",
       subtitle: "비전 플래너와 함께하는 성장 프로그램",
       description: "현실적인 목표 세팅, 감정관리 및 스트레스 관리, 나의 개선점 발견까지. 우연히 만난 네잎클로버처럼 당신에게 작은 행운이 됩니다.",
       originalPrice: "",
@@ -435,7 +435,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Challenge of 2026 Section */}
+      {/* Challenge of 2027 Section */}
       <section className="py-12 md:py-16 bg-gradient-to-r from-green-50 to-emerald-50 dark:from-green-950/20 dark:to-emerald-950/20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
@@ -445,7 +445,7 @@ export default function Home() {
                   <div className="aspect-[3/4] md:aspect-auto md:h-full relative">
                     <Image
                       src="/event1/2026 main.png"
-                      alt="챌린지 오브 2026"
+                      alt="챌린지 오브 2027"
                       fill
                       className="object-cover"
                     />
@@ -455,7 +455,7 @@ export default function Home() {
                   <Badge className="w-fit mb-3 bg-green-100 text-green-700 hover:bg-green-200" variant="secondary">
                     행사
                   </Badge>
-                  <h3 className="text-2xl md:text-3xl font-bold mb-3">챌린지 오브 2026</h3>
+                  <h3 className="text-2xl md:text-3xl font-bold mb-3">챌린지 오브 2027</h3>
                   <p className="text-muted-foreground mb-2">
                     우연히 만난 네잎클로버처럼, 당신에게 작은 행운이 됩니다.
                   </p>

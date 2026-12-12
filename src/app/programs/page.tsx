@@ -150,7 +150,7 @@ export default function ProgramsPage() {
     },
     {
       id: 9,
-      title: "챌린지 오브 2026",
+      title: "챌린지 오브 2027",
       subtitle: "비전 플래너와 함께하는 성장 프로그램",
       description: "현실적인 목표 세팅, 감정관리 및 스트레스 관리, 나의 개선점 발견까지. 우연히 만난 네잎클로버처럼 당신에게 작은 행운이 됩니다.",
       originalPrice: "",
